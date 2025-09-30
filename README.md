@@ -1,2 +1,2 @@
-# Idlly-Webiste
-This is the my first website.
+# Partice
+This is the my first Github file.
